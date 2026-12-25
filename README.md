@@ -39,13 +39,14 @@ I'm currently developing my skills in Web Development through continuous learnin
 
 I'm building my portfolio one project at a time.
 
-| Project                      | Description                                | Status  |
-| ---------------------------- | ------------------------------------------ | ------- |
-| Personal Portfolio           | A website introducing me and my skills     | Planned |
+| Project | Description | Status |
+|---|---|---|
+| Personal Portfolio | A website introducing me and my skills | Planned |
 | Student Registration Website | A website for managing student information | Planned |
-| Interactive Web Project      | A project using HTML, CSS and JavaScript   | Planned |
+| Interactive Web Project | A project using HTML, CSS and JavaScript | Planned |
 
 *I'll update this section as I complete each project.*
+
 
 ---
 
